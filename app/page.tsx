@@ -82,8 +82,8 @@ export default function App() {
       liveUrl: 'https://hazardous-object-detection.onrender.com',
       githubUrl: 'https://github.com/Abdulla-B-Official/Hazardous-Object-Detection-Project',
       badge: 'Live Application',
-      details: 'Built using YOLOv9 fine-tuned on industrial dataset annotations. Features real-time video streaming, bounding box overlays, and confidence threshold controls.',
-      metrics: ['YOLOv9 Architecture', 'Render Deployment', 'Real-Time Inference']
+      details: 'Built using YOLOv8/v9 with dataset augmentation, OpenCV processing, and a Flask web application deployed on Render.',
+      metrics: ['Object Detection', 'Render Deployment', 'Real-Time Inference']
     },
     {
       id: 'weldvision-ai',
@@ -91,11 +91,47 @@ export default function App() {
       category: 'Computer Vision',
       tags: ['YOLOv8s ONNX', 'OpenCV', 'Flask', 'React'],
       summary: 'Industrial vision inspection platform identifying micro-cracks, surface porosity, and structural welding defects in manufacturing lines.',
-      liveUrl: null,
-      githubUrl: 'https://github.com/Abdulla-B-Official/WeldVision-AI',
+      liveUrl: 'https://weldvision-ai-project.onrender.com',
+      githubUrl: 'https://github.com/Abdulla-B-Official/WeldVision_AI-YOLOv8s_Weld_Defect_Detection_Project',
       badge: 'Industrial ML',
-      details: 'Leverages ONNX Runtime for ultra-fast CPU/GPU inference. Features an interactive dashboard connected to a lightweight Flask REST backend.',
-      metrics: ['ONNX Accelerated', 'Defect Segmentation', 'Industrial QC']
+      details: 'Leverages a custom-trained YOLOv8s model exported to ONNX for fast inference with a Flask backend and web interface.',
+      metrics: ['YOLOv8s ONNX', 'Weld Inspection', 'Flask Web App']
+    },
+    {
+      id: 'question-answering-system',
+      title: 'Extractive Question-Answering System',
+      category: 'NLP & Semantic Search',
+      tags: ['PyTorch', 'RoBERTa', 'SQuAD', 'Flask'],
+      summary: 'Extractive reading comprehension system that locates exact answer spans within provided context passages via a Flask interface.',
+      liveUrl: null,
+      githubUrl: 'https://github.com/Abdulla-B-Official/Question-Answering-System-Project',
+      badge: 'Transformer QA',
+      details: 'Powered by deepset/roberta-base-squad2 and PyTorch on SQuAD-style passages with a local Flask web UI.',
+      metrics: ['RoBERTa SQuAD2', 'PyTorch Inference', 'Span Extraction']
+    },
+    {
+      id: 'fake-news-detection',
+      title: 'Fake News Detection Engine',
+      category: 'NLP & Semantic Search',
+      tags: ['NLP', 'Classification', 'Python', 'Flask'],
+      summary: 'Text classification engine designed to distinguish reliable news content from misinformation through a modular Flask app.',
+      liveUrl: null,
+      githubUrl: 'https://github.com/Abdulla-B-Official/Fake-News-Detection-Engine-Project',
+      badge: 'NLP Classifier',
+      details: 'Evaluated across 2,000 test samples with a modular Flask backend and interactive frontend interface.',
+      metrics: ['98% Accuracy & F1', '2,000 Test Samples', 'Flask Backend']
+    },
+    {
+      id: 'acme-recommendation-similarity',
+      title: 'Acme Recommendation & Semantic Search',
+      category: 'NLP & Semantic Search',
+      tags: ['SentenceTransformers', 'FAISS', 'Python', 'Flask'],
+      summary: 'Semantic similarity search and product recommendation system matching items by meaning using dense embeddings and vector search.',
+      liveUrl: null,
+      githubUrl: 'https://github.com/Abdulla-B-Official/Acme-Recommendation-Similarity-System-Project',
+      badge: 'Semantic Search',
+      details: 'Uses SentenceTransformers (all-MiniLM-L6-v2) and FAISS vector indexing served through a Flask web application.',
+      metrics: ['all-MiniLM-L6-v2', 'FAISS Vector Index', 'Similarity Ranking']
     },
     {
       id: 'ai-resume-screening',
@@ -106,44 +142,80 @@ export default function App() {
       liveUrl: null,
       githubUrl: 'https://github.com/Abdulla-B-Official/AI-Resume-Screening-System',
       badge: 'NLP System',
-      details: 'Parses PDF and Docx resumes, extracts key candidate skills, and compares dense vector embeddings using SentenceTransformers.',
-      metrics: ['Automated Parsing', 'Dense Similarity Match', 'Candidate Ranking']
+      details: 'Parses resumes, extracts skills, and compares semantic similarity against role requirements.',
+      metrics: ['Resume Parsing', 'Semantic Matching', 'Candidate Scoring']
     },
     {
       id: 'language-translation',
       title: 'Language Translation System',
       category: 'NLP & Semantic Search',
-      tags: ['Seq2Seq', 'FLAN-T5', 'Keras LSTM/GRU', 'PyTorch'],
-      summary: 'Neural Machine Translation system comparing recurrent sequence models against fine-tuned transformer architectures for English to Tamil translation.',
+      tags: ['LSTM', 'GRU', 'FLAN-T5', 'PyTorch'],
+      summary: 'English-to-Tamil neural machine translation project comparing recurrent encoder-decoders against transformer models.',
       liveUrl: null,
-      githubUrl: 'https://github.com/Abdulla-B-Official/Language-Translation-System',
+      githubUrl: 'https://github.com/Abdulla-B-Official/Language_Translation_System_Project',
       badge: 'Transformer NMT',
-      details: 'Implements dual model comparison: Recurrent Encoder-Decoder with attention and fine-tuned FLAN-T5 LLM models for natural translation.',
-      metrics: ['BLEU Evaluation', 'Transformer Fine-tuning', 'Seq2Seq Architecture']
+      details: 'Compares Simple RNN, LSTM, and GRU encoder-decoder architectures alongside FLAN-T5 in Google Colab.',
+      metrics: ['RNN / LSTM / GRU', 'FLAN-T5 Comparison', 'English to Tamil']
     },
     {
       id: 'legal-clause-similarity',
       title: 'Legal Clause Similarity Engine',
       category: 'NLP & Semantic Search',
-      tags: ['SentenceTransformers', 'FAISS', 'NLP', 'Flask'],
-      summary: 'Dense vector semantic search engine performing sub-millisecond clause comparison across large regulatory and contract databases.',
+      tags: ['NLP', 'Similarity', 'JavaScript', 'Flask'],
+      summary: 'Full-stack clause comparison tool helping surface semantically similar legal clauses and contract language.',
       liveUrl: null,
-      githubUrl: 'https://github.com/Abdulla-B-Official/Legal-Clause-Similarity-Engine',
-      badge: 'Vector Search',
-      details: 'Utilizes fine-tuned Transformer embeddings indexed with FAISS for semantic search across thousands of legal clause vectors.',
-      metrics: ['FAISS Indexing', 'Sub-10ms Lookup', 'Cosine Vector Search']
+      githubUrl: 'https://github.com/Abdulla-B-Official/Legal-Clause-Similarity-Engine-Project',
+      badge: 'Clause Matching',
+      details: 'Combines Python similarity processing with an interactive HTML, CSS, and JavaScript frontend.',
+      metrics: ['Clause Comparison', 'Full-Stack UI', 'Python Backend']
     },
     {
       id: 'customer-feedback-sentiment',
       title: 'Customer Feedback Sentiment Analysis',
       category: 'NLP & Semantic Search',
       tags: ['TF-IDF', 'Logistic Regression', 'FastAPI', 'Python'],
-      summary: 'Automated real-time NLP text classification microservice evaluating customer review text and sentiment polarity.',
+      summary: 'Automated real-time NLP text classification service evaluating customer feedback and sentiment polarity.',
       liveUrl: null,
-      githubUrl: 'https://github.com/Abdulla-B-Official/Customer-Feedback-Sentiment-Analysis',
+      githubUrl: 'https://github.com/Abdulla-B-Official/Customer-Feedback-Sentiment-Analysis-System',
       badge: 'API Microservice',
-      details: 'Class-balanced text classification pipeline vectorized with TF-IDF and served through high-performance FastAPI endpoints.',
-      metrics: ['FastAPI Microservice', 'TF-IDF Vectorizer', 'Production Ready']
+      details: 'Uses TF-IDF features and Logistic Regression exposed through FastAPI endpoints.',
+      metrics: ['FastAPI Service', 'TF-IDF + LogReg', 'Feedback Polarity']
+    },
+    {
+      id: 'next-word-prediction',
+      title: 'Next Word Prediction System',
+      category: 'NLP & Semantic Search',
+      tags: ['NLP', 'Language Modeling', 'Python'],
+      summary: 'Predictive text modeling system that suggests probable next words given an input phrase.',
+      liveUrl: null,
+      githubUrl: 'https://github.com/Abdulla-B-Official/Next-Word-Prediction-System',
+      badge: 'Language Model',
+      details: 'Trained sequence language model for next-token completion and text generation experiments.',
+      metrics: ['Sequence Prediction', 'Text Generation', 'Python Pipeline']
+    },
+    {
+      id: 'news-classification',
+      title: 'News Classification System',
+      category: 'NLP & Semantic Search',
+      tags: ['NLP', 'Text Classification', 'Python'],
+      summary: 'Modular text classification pipeline categorizing news articles into topics automatically.',
+      liveUrl: null,
+      githubUrl: 'https://github.com/Abdulla-B-Official/News-Classification-Project',
+      badge: 'Topic Classifier',
+      details: 'End-to-end preprocessing, feature extraction, and multi-class text categorization workflow.',
+      metrics: ['Multi-Class NLP', 'Text Preprocessing', 'Modular Pipeline']
+    },
+    {
+      id: 'email-spam-detection',
+      title: 'Email Spam Detection System',
+      category: 'NLP & Semantic Search',
+      tags: ['NLP', 'Classification', 'Python'],
+      summary: 'Spam filtering pipeline trained to flag unwanted or suspicious messages from text features.',
+      liveUrl: null,
+      githubUrl: 'https://github.com/Abdulla-B-Official/Email-Spam-Detection-Project',
+      badge: 'Spam Filter',
+      details: 'Applies text cleaning, vectorization, and classification modeling to separate spam from legitimate messages.',
+      metrics: ['Binary Text Classifier', 'Feature Vectorization', 'Python Implementation']
     },
     {
       id: 'mnist-autoencoder',
@@ -154,10 +226,35 @@ export default function App() {
       liveUrl: null,
       githubUrl: 'https://github.com/Abdulla-B-Official/MNIST-Autoencoder-Studio',
       badge: 'Deep Learning',
-      details: 'Custom deep convolutional autoencoder architecture trained to compress high-dimensional digit representations and reconstruct noise-free images.',
+      details: 'Custom deep convolutional autoencoder architecture trained to compress digit representations and reconstruct clean images.',
       metrics: ['Convolutional Autoencoder', 'Denoising Capability', 'Latent Space Mapping']
+    },
+    {
+      id: 'netflix-recommendation-system',
+      title: 'Netflix Movie & Show Recommendation',
+      category: 'Data & Analytics',
+      tags: ['TF-IDF', 'Cosine Similarity', 'Streamlit', 'Python'],
+      summary: 'Content-based recommendation web app suggesting movies and shows based on metadata similarity.',
+      liveUrl: null,
+      githubUrl: 'https://github.com/Abdulla-B-Official/Netflix-Movie-Recommendation-System-Project',
+      badge: 'Streamlit App',
+      details: 'Built with TF-IDF vectorization and cosine similarity, deployed on Streamlit Community Cloud.',
+      metrics: ['TF-IDF + Cosine', 'Content Filtering', 'Streamlit UI']
+    },
+    {
+      id: 'map-price-violation-tracker',
+      title: 'MAP & LLP Pricing Violation Tracker',
+      category: 'Data & Analytics',
+      tags: ['MySQL', 'SQL', 'Data Analytics', 'Python'],
+      summary: 'Relational database system designed to detect Minimum Advertised Price (MAP) and LLP violations across sellers.',
+      liveUrl: null,
+      githubUrl: 'https://github.com/Abdulla-B-Official/MAP_Project',
+      badge: 'SQL Analytics',
+      details: 'Structured MySQL schema and analytical queries to audit marketplace pricing compliance.',
+      metrics: ['MySQL Schema', 'Compliance Queries', 'Price Auditing']
     }
   ];
+
 
   const certifications = [
     {
