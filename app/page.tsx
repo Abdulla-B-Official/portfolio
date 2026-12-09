@@ -176,7 +176,7 @@ export default function App() {
       tags: ['TF-IDF', 'Logistic Regression', 'FastAPI', 'Python'],
       summary: 'Automated real-time NLP text classification service evaluating customer feedback and sentiment polarity.',
       liveUrl: null,
-      githubUrl: 'https://github.com/Abdulla-B-Official/Customer-Feedback-Sentiment-Analysis-System',
+      githubUrl: 'https://github.com/Abdulla-B-Official/Customer-Feedback-Analysis-System',
       badge: 'API Microservice',
       details: 'Uses TF-IDF features and Logistic Regression exposed through FastAPI endpoints.',
       metrics: ['FastAPI Service', 'TF-IDF + LogReg', 'Feedback Polarity']
@@ -224,7 +224,7 @@ export default function App() {
       tags: ['TensorFlow', 'Keras', 'Deep Learning', 'CNN'],
       summary: 'Interactive neural network workbench showcasing deep convolutional autoencoders for digit image compression and noise removal.',
       liveUrl: null,
-      githubUrl: 'https://github.com/Abdulla-B-Official/MNIST-Autoencoder-Studio',
+      githubUrl: 'https://github.com/Abdulla-B-Official/MNIST-AutoEncoder-WebApp-Project',
       badge: 'Deep Learning',
       details: 'Custom deep convolutional autoencoder architecture trained to compress digit representations and reconstruct clean images.',
       metrics: ['Convolutional Autoencoder', 'Denoising Capability', 'Latent Space Mapping']
@@ -248,7 +248,7 @@ export default function App() {
       tags: ['MySQL', 'SQL', 'Data Analytics', 'Python'],
       summary: 'Relational database system designed to detect Minimum Advertised Price (MAP) and LLP violations across sellers.',
       liveUrl: null,
-      githubUrl: 'https://github.com/Abdulla-B-Official/MAP_Project',
+      githubUrl: 'https://github.com/Abdulla-B-Official/MAP-LLP-Pricing-Violation-Tracker',
       badge: 'SQL Analytics',
       details: 'Structured MySQL schema and analytical queries to audit marketplace pricing compliance.',
       metrics: ['MySQL Schema', 'Compliance Queries', 'Price Auditing']
