@@ -306,42 +306,42 @@ export default function App() {
       title: 'Python Programming',
       repo: 'Python-Data-Science',
       description: 'Core object-oriented Python, data structures, algorithms, and automated pipeline scripts.',
-      link: 'https://github.com/Abdulla-B-Official/Python-Data-Science',
+      link: 'https://github.com/Abdulla-B-Official/Python-Journey',
       icon: Code2
     },
     {
       title: 'Data Analytics & Statistics',
       repo: 'Statistics-and-Data-Analytics',
       description: 'Exploratory Data Analysis (EDA), hypothesis testing, probability distributions, Pandas, and NumPy.',
-      link: 'https://github.com/Abdulla-B-Official/Statistics-and-Data-Analytics',
+      link: 'https://github.com/Abdulla-B-Official/Statistics-Journey',
       icon: Terminal
     },
     {
       title: 'Machine Learning Engineering',
       repo: 'Machine-Learning-Workflows',
       description: 'Supervised and unsupervised models, scikit-learn, hyperparameter tuning, and evaluation metrics.',
-      link: 'https://github.com/Abdulla-B-Official/Machine-Learning-Workflows',
+      link: 'https://github.com/Abdulla-B-Official/Machine-Learning-Journey',
       icon: Cpu
     },
     {
       title: 'Deep Learning & Neural Networks',
       repo: 'Deep-Learning-TensorFlow-PyTorch',
       description: 'Convolutional neural networks, TensorFlow, Keras, PyTorch, autoencoders, and optimization routines.',
-      link: 'https://github.com/Abdulla-B-Official/Deep-Learning-TensorFlow-PyTorch',
+      link: 'https://github.com/Abdulla-B-Official/Deep-Learning-Journey',
       icon: Brain
     },
     {
       title: 'NLP & Transformers Guide',
       repo: 'NLP-Transformers-Guide',
       description: 'Text preprocessing, embeddings, Hugging Face, Transformers, BART, FLAN-T5, and vector search.',
-      link: 'https://github.com/Abdulla-B-Official/NLP-Transformers-Guide',
+      link: null,
       icon: Layers
     },
     {
       title: 'SQL & Database Analytics',
       repo: 'SQL-Database-Analytics',
       description: 'Complex SQL queries, joins, aggregations, database design, and MySQL analytics operations.',
-      link: 'https://github.com/Abdulla-B-Official/SQL-Database-Analytics',
+      link: 'https://github.com/Abdulla-B-Official/SQL-Journey',
       icon: Database
     }
   ];
@@ -882,7 +882,7 @@ export default function App() {
               return (
                 <a 
                   key={idx}
-                  href={item.link}
+                  href={item.link ?? undefined}
                   target="_blank"
                   rel="noreferrer"
                   className="group p-6 rounded-2xl bg-[#0b1120] border border-slate-800 hover:border-teal-500/50 transition-all duration-300 flex flex-col justify-between space-y-4 shadow-md hover:shadow-xl hover:shadow-teal-500/5"
