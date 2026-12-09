@@ -80,7 +80,7 @@ export default function App() {
       tags: ['YOLOv9', 'OpenCV', 'Python', 'Flask'],
       summary: 'Real-time computer vision application detecting dangerous items with live bounding box annotations and confidence score meters.',
       liveUrl: 'https://hazardous-object-detection.onrender.com',
-      githubUrl: 'https://github.com/Abdulla-B-Official/Hazardous-Object-Detection',
+      githubUrl: 'https://github.com/Abdulla-B-Official/Hazardous-Object-Detection-Project',
       badge: 'Live Application',
       details: 'Built using YOLOv9 fine-tuned on industrial dataset annotations. Features real-time video streaming, bounding box overlays, and confidence threshold controls.',
       metrics: ['YOLOv9 Architecture', 'Render Deployment', 'Real-Time Inference']
